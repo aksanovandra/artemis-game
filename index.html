@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARTEMIS GAME</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #090909;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 22px;
+  background: #151515;
+  border-bottom: 2px solid #e32636;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+header span { color: #ed2638; }
+
+.hero {
+  margin: 20px;
+  padding: 28px 20px;
+  background: linear-gradient(130deg,#350d13,#171717);
+  border-radius: 15px;
+}
+
+.hero h1 { font-size: 30px; }
+.hero span { color: #ff3045; }
+.hero p { color: #ccc; }
+
+.container { padding: 20px; }
+
+.games {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+}
+
+.game {
+  background: #191919;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 17px;
+}
+
+.game h3 { color: #ff4050; }
+.game p { color: #aaa; font-size: 12px; }
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #df2337;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.notice {
+  margin-top: 20px;
+  padding: 13px;
+  background: #202020;
+  border-radius: 9px;
+  color: #aaa;
+  font-size: 12px;
+}
+
+footer {
+  padding: 25px;
+  text-align: center;
+  color: #777;
+}
+</style>
+</head>
+<body>
+
+<header>ARTEMIS<span>.</span>GAME</header>
+
+<section class="hero">
+  <h1>LEVEL UP<br><span>YOUR GAME.</span></h1>
+  <p>Top up game favoritmu dengan mudah.</p>
+</section>
+
+<main class="container">
+  <h2>PILIH GAME</h2>
+
+  <div class="games">
+    <div class="game">
+      <h3>FREE FIRE</h3>
+      <p>Diamond Free Fire</p>
+      <button onclick="pilih('Free Fire')">
+        PILIH GAME
+      </button>
+    </div>
+
+    <div class="game">
+      <h3>MOBILE LEGENDS</h3>
+      <p>Diamond & WDP</p>
+      <button onclick="pilih('Mobile Legends')">
+        PILIH GAME
+      </button>
+    </div>
+  </div>
+
+  <div class="notice">
+    MODE DEMO: Belum menerima pembayaran
+    atau memproses top up sungguhan.
+  </div>
+</main>
+
+<footer>
+  © 2026 ARTEMIS STORE
+  All Rights Reserved.
+</footer>
+
+<script>
+function pilih(game) {
+  alert("Kamu memilih " + game +
+  ". Fitur pemesanan sedang dikembangkan!");
+}
+</script>
+
+</body>
+</html>
